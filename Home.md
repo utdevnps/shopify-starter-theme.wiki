@@ -1,5 +1,3 @@
-Shopify Theme Development 
-================================================
 We need to do following actions for start theme development 
 
 1. Understand theme customization in shopify.
